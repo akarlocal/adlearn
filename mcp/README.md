@@ -15,7 +15,7 @@ Plus the `adlearn_summarize` prompt as a one-click starting point.
 
 **Zero API cost, zero hosting.** The server runs locally over stdio; your AI
 subscription does the summarizing. The saved files import into the
-[ADLearn web app](https://github.com/) or open in any text editor.
+[ADLearn web app](https://akarlocal.github.io/adlearn/) or open in any text editor.
 
 ## Install — Claude Desktop
 
@@ -59,7 +59,7 @@ One summary paragraph of 2-4 sentences.
 - Key point 2
 ```
 
-Full spec: `SPEC.md` in the [ADLearn repository]. Reference parsers: Python and
+Full spec: `SPEC.md` in the [ADLearn repository](https://github.com/akarlocal/adlearn). Reference parsers: Python and
 JavaScript (this package). `@pelajaran` is accepted as an alias for `@subject`.
 
 ## Development
