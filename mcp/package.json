@@ -1,0 +1,16 @@
+{
+  "name": "adlearn-mcp",
+  "version": "1.0.0",
+  "description": "ADLearn MCP server — official format instructions, a spec validator, and note saving for ADLearn 1.0 study summaries. Works with your own AI subscription, zero API cost.",
+  "type": "module",
+  "bin": { "adlearn-mcp": "index.js" },
+  "files": ["index.js", "parser.js", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "keywords": ["mcp", "adlearn", "study", "summary", "notes", "claude", "model-context-protocol"],
+  "license": "MIT",
+  "scripts": { "test": "node test.mjs" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.1"
+  }
+}

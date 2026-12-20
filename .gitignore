@@ -1,0 +1,11 @@
+# dependencies
+node_modules/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# logs & local
+*.log
+*.local
+.env
